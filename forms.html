@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sample Form</title>
+</head>
+<body>
+    <form action="/action.php">
+        Name: <input type="text" name="Name" placeholder="Enter your Name" required><br><br>
+        Email: <input type="email" name="Email" placeholder="Enter your Email" required><br><br>
+        Password: <input type="password" name="Password" placeholder="Enter your Password" required>
+        <br><br>
+        <b><u>Gender:</u></b>
+        <label for="gender_male">
+        <li>
+            <br>
+            <input type="radio" name="gender" id="gender_male" value="male">Male
+        </label></li><br>
+        </label>
+        <label for="gender_female">
+            <li>
+            <input type="radio" name="gender" id="gender_female" value="female">Female
+            </li><br>
+        </label>
+        <label for="gender_other">
+            <li>
+        <input type="radio" name="gender" id="gender_other" value="other">Other
+            </li>
+        </label>
+        <br>
+        <input type="submit" name="submit" id="submit" value="Submit"> <br><br>
+    </form>
+</body>
+</html>

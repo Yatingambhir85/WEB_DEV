@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>India Flag</title>
+    <style>
+        .flag {
+            width: auto;
+            height: 500px;
+            border: 2px solid #222;
+            margin: 40px auto;
+            box-shadow: 0 0 8px #888;
+        }
+        .saffron {
+            background: #FF9933;
+            height: 33.33%;
+        }
+        .white {
+            background: #fff;
+            height: 33.33%;
+            position: relative;
+        }
+        .green {
+            background: #138808;
+            height: 33.33%;
+        }
+        .chakra {
+            position: absolute;
+            left: 50%;
+            top: 50%;
+            transform: translate(-50%, -50%);
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            border: 3px solid #054187;
+            box-sizing: border-box;
+        }
+        .chakra-line {
+            position: absolute;
+            left: 50%;
+            top: 50%;
+            width: 2px;
+            height: 70px;
+            background: #054187;
+            transform-origin: bottom center;
+        }
+    </style>
+</head>
+<body>
+    <div class="flag">
+        <div class="saffron"></div>
+        <div class="white">
+            <div class="chakra">
+                <!-- 24 spokes for Ashoka Chakra -->
+                <!-- Each line is rotated by 15 degrees -->
+                <script>
+                    for(let i=0; i<24; i++) {
+                        document.write('<div class="chakra-line" style="transform: translate(-50%, -100%) rotate(' + (i*15) + 'deg);"></div>');
+                    }
+                </script>
+            </div>
+        </div>
+        <div class="green"></div>
+    </div>
+</body>
+</html>

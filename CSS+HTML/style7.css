@@ -1,0 +1,28 @@
+#first_div{
+    height:100px;
+    width: 667px;
+    background-color: pink;
+    border-style: double;
+    border-width: 8px;
+    padding-left: 20px;
+    padding-top:25px;
+    margin-top:25px
+}
+
+h1{
+    background-color: aqua;
+    height: 40px;
+    text-align: center;
+    border:4px solid red;
+    border-radius:8px;
+    padding:2px 3px 4px;
+
+}
+
+#circle{
+    height:100px;
+    width:100px;
+    border-radius: 50%;
+    background-color: blue;
+    border: 5px double black;
+}
